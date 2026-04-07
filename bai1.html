@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="arr" placeholder="Nhap mang so nguyen">
+    <button type="button" onclick="bai1()">Submit</button>
+    <script>
+        function bai1(){
+            let input = document.getElementById('arr').value;
+            let arr = input.split(',').map(num => parseInt(num));
+            let odd = 0;
+            let even = 0;
+            if(arr.length > 20){
+                alert("Mảng không được phép chứa hơn 20 phần tử")
+            }
+            else{
+                for(let i=0;i<arr.length;i++){
+                    if(arr[i]%2==0){
+                        even+=arr[i]
+                    }
+                    else{
+                        odd+=arr[i]
+                    }
+                }
+                let sum = even - odd
+                alert("Hiệu của Tổng các số chẵn và Tổng các số lẻ có trong mảng là: "+sum)
+            }
+        }
+    </script>
+</body>
+</html>

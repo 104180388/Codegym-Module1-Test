@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let demoArr = [2,9,8,7,6,5,13,11,56,43,5,7,8345,3563];
+        let newArr = []
+        let num1 = 5
+        function check(num) {
+            if (num < 2) {
+                return false;
+            }
+            for (let i = 2; i <= Math.sqrt(num); i++) {
+                if (num % i === 0) {
+                    return false;
+                }
+            }
+            newArr.push(num);
+            return true;
+        }
+
+        function mangSoNguyenTo(arr){
+            for(let i=0;i<arr.length;i++){
+                check(arr[i])
+            }
+        }
+        
+        mangSoNguyenTo(demoArr)
+        newArr.sort((a, b) => a - b);
+        console.log(newArr)
+    </script>
+</body>
+
+</html>
