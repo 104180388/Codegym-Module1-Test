@@ -51,18 +51,21 @@ function addPhone() {
     let brand = document.getElementById("brand").value
     let price = parseInt(document.getElementById("price").value)
     phoneList.push(new Phone(phoneCode, name, brand, price))
-
-    let phoneTable;
-    phoneTable = "<table border='1' width='300' cellspacing='0' cellpadding='3'>" + "<tr>" + "<td>" + 'Mã Điện thoại' + "</td>" +
-        "<td>" + 'Tên điện thoại' + "</td>" +
-        "<td>" + 'Hãng điện thoại' + "</td>" +
-        "<td>" + 'Giá điện thoại(VND)' + "</td>" +
-        "</tr>"
-    for (i = 0; i < phoneList.length; i++) {
-        phoneTable = phoneTable + "<tr>";
-
-    }
-    phoneTable = phoneTable + "</table>";
 }
+
+let phoneTable;
+
+phoneTable = "<table border='1' width='300' cellspacing='0' cellpadding='3'>" + "<tr>" + "<td>" + 'Mã Điện thoại' + "</td>" +
+    "<td>" + 'Tên điện thoại' + "</td>" +
+    "<td>" + 'Hãng điện thoại' + "</td>" +
+    "<td>" + 'Giá điện thoại(VND)' + "</td>" +
+    "</tr>"
+for (i = 0; i < phoneList.length; i++) {
+    phoneTable = phoneTable + "<tr>";
+
+}
+phoneTable = phoneTable + "</table>";
+
+document.write(phoneTable)
 
 console.log(phoneList)
